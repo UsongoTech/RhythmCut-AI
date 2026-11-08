@@ -4,12 +4,6 @@
     "slug": "RhythmCut-AI",
     "version": "1.0.0",
     "owner": "azzbashs-team",
-    "icon": "./assets/icon.png",
-    "splash": {
-      "image": "./assets/splash.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
-    },
     "android": {
       "package": "com.azzbash.rhythmcutai"
     },
