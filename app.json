@@ -3,13 +3,13 @@
     "name": "RhythmCut-AI",
     "slug": "RhythmCut-AI",
     "version": "1.0.0",
-    "owner": "azzbashs-team",
-    "android": {
-      "package": "com.azzbash.rhythmcutai"
+    "owner": "azzbash",
+    "cli": {
+      "appVersionSource": "remote"
     },
     "extra": {
       "eas": {
-        "projectId": "2c2fcaef-f634-4355-8bc6-0c9de60f4b1a"
+        "projectId": "6b46758d-c967-4b92-b5e2-925e4b0a9c31"
       }
     }
   }
