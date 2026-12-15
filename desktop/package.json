@@ -1,0 +1,39 @@
+{
+  "name": "rhythmcut-ai",
+  "version": "1.0.0",
+  "description": "AI-powered audio and video beat cutter for clean, rhythm-synced media edits.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "pack:msix": "electron-builder --win appx"
+  },
+  "build": {
+    "appId": "com.azzbash.rhythmcutai",
+    "productName": "RhythmCut-AI",
+    "win": {
+      "target": [
+        {
+          "target": "appx",
+          "arch": [
+            "x64",
+            "arm64"
+          ]
+        }
+      ]
+    },
+    "appx": {
+      "identityName": "YOUR_PARTNER_CENTER_IDENTITY_NAME",
+      "publisher": "CN=YOUR-PUBLISHER-GUID",
+      "publisherDisplayName": "Your Publisher Display Name",
+      "applicationId": "RhythmCutAI",
+      "displayName": "RhythmCut-AI",
+      "languages": [
+        "en-US"
+      ]
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  }
+}
