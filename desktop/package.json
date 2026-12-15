@@ -22,9 +22,9 @@
       ]
     },
     "appx": {
-      "identityName": "YOUR_PARTNER_CENTER_IDENTITY_NAME",
-      "publisher": "CN=YOUR-PUBLISHER-GUID",
-      "publisherDisplayName": "Your Publisher Display Name",
+      "identityName": "UsongoTech.RhythmCut-AI",
+      "publisher": "CN=882E785B-0059-4407-9485-642493CF269C",
+      "publisherDisplayName": "Usongo Technologies",
       "applicationId": "RhythmCutAI",
       "displayName": "RhythmCut-AI",
       "languages": [
